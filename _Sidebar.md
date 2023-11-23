@@ -6,6 +6,7 @@
 * [Customizing the project layout](Customizing-the-project-layout)
 * [Customizing menu entries in the IDE](Customizing-menu-entries-in-the-IDE)
 * [Excluding sources from the active build configuration](Excluding-sources-from-the-active-build-configuration)
+* [Ignoring a subdirectory from a monitored folder](Ignoring-a-subdirectory-from-a-monitored-folder)
 * [Command line operation](Command-line-operation)
 
 ### Project migration articles
