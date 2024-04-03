@@ -4,7 +4,8 @@ Starting from EWPtool 4.2.4, any monitored subdirectory containing an empty file
 
 Eliminating the `.ewptoolignore` file from a monitored subdirectory will make it become detectable by EWPtool.
 
->__Note__ The file `.ewptoolignore` applies to its own subdirectory. If the subdirectory contains deeper levels, those will __not__ be ignored. In the example below:
+> [!NOTE]
+>The file `.ewptoolignore` applies to its own subdirectory. If the subdirectory contains deeper levels, those will __not__ be ignored. In the example below:
 > ```
 >Folder_1/source.c
 >Folder_1/source.h
