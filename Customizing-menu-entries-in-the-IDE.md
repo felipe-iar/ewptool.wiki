@@ -29,5 +29,6 @@ While this log can be useful for diagnosing problems, there might be a particula
 </tools>
 ```
 
->__Note__ Refer to [Command line operation](Command-line-operation) for all the command line options.
+> [!NOTE]
+> Refer to [Command line operation](Command-line-operation) for all the command line options.
 
