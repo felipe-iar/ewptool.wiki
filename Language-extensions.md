@@ -38,7 +38,7 @@ The following attributes are supported in part or in whole:
 | `warn_unused_result` |
 | `weak` |
 
->__Note__
+>[!NOTE]
 >The table above applies to
 >| Product | Version |
 >| -       | -        |
