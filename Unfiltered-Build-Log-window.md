@@ -10,6 +10,7 @@ So that the command lines used to build an application can be __copied__ to a cu
 
 ![image](https://github.com/IARSystems/project-migration-tools/assets/54443595/9d6a4b8b-8031-4788-8800-c4d806b816c2)
 
->__Note__ the Build window's context menu can also be used to select _live logging_ (__Live Log to File__) for later use.
+>[!NOTE]
+>The Build window's context menu can also be used to select _live logging_ (__Live Log to File__) for later use.
 
 The unfiltered Build Log window (or a build log file) reveals the options used by the underlying tools to build an `*.ewp` project.
