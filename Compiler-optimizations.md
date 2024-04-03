@@ -19,8 +19,10 @@ When the __High/Speed__ level is selected, the check box `No size constraints` c
 
 The __Enabled Transformations__ can be cherry-picked when higher optimization levels are selected. When enabled, these transformations significantly affect the code generation for the better. 
 
->:bulb: When __debugging__ code, it is recommended to leave the compiler optimization level on __None__ or __Low__, where those transformations do not happen, so the generated code will have a better correlation with the source code. A lower optimization level provides better visibility for debugging purposes. The "Debug" configuration uses the __Low__ level as default. 
+>[!TIP]
+>When __debugging__ code, it is recommended to leave the compiler optimization level on __None__ or __Low__, where those transformations do not happen, so the generated code will have a better correlation with the source code. A lower optimization level provides better visibility for debugging purposes. The "Debug" configuration uses the __Low__ level as default. 
 
->:bulb: When the application is ready to be __released__, with its source code already debugged, the compiler optimization level can be raised to __High__ as in the "Release" build configuration. The __Workspace window__ offers a build configuration drop-down box which allows to quickly switch back and forth amongst the project’s build configurations:
+>[!TIP]
+>When the application is ready to be __released__, with its source code already debugged, the compiler optimization level can be raised to __High__ as in the "Release" build configuration. The __Workspace window__ offers a build configuration drop-down box which allows to quickly switch back and forth amongst the project’s build configurations:
 >
 >![workspace-build-configuration-switcher](https://github.com/IARSystems/project-migration-tools/assets/54443595/0d3b85f0-4e92-4fd4-89c7-0875792e9f56)
