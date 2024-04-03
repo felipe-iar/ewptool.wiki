@@ -6,4 +6,5 @@ The linker configuration file (`*.icf`) will automatically change according to t
 
 ![project-options-linker](https://github.com/IARSystems/project-migration-tools/assets/54443595/35db3372-1964-46e6-a56e-148a696cf728)
 
->:bulb: Special applications, such as bootloaders, might require custom linker configuration. For applying a custom linker configuration to the application enable __Override default__ pointing to the customized (`*.icf`) file.
+>[!TIP]
+>Special applications, such as bootloaders, might require custom linker configuration. For applying a custom linker configuration to the application enable __Override default__ pointing to the customized (`*.icf`) file.
