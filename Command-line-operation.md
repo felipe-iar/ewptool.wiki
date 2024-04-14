@@ -1,20 +1,29 @@
-It is possible to operate EWPtool from the command line.
-
-## Applies to
-* EWPtool 4.2.0+
+EWPtool can be used directly from the command line (e.g., "Command Prompt" or "PowerShell") for operating over an existing project file (`*.ewp`). 
 
 ## Usage
-
+The syntax for using EWPtool from the command line is:
 ```
-EWPtool.exe [OPTIONS]
+EWPtool.exe -p <drive>:\<project-folder> -n <project-name> -c <build-configuration> [OPTIONS]
 ```
 
-| Option    | Description                                              | Observation     |
-| -         | -                                                        | -               |
-| `-p`      | Project Directory ([`$PROJ_DIR$`](Glossary#proj_dir))    | REQUIRED        |
-| `-n`      | Project Name ([`$PROJ_FNAME$`](Glossary#proj_fname))     | REQUIRED        |
-| `-c`      | Configuration ([`$CONFIG_NAME$`](Glossary#config_name))  | REQUIRED        |
-| `-f`      | Force folder selection                                   | `true`/`false*` |
-| `-l`      | Enable logging                                           | `true`/`false*` |
+The required parameters and options are:
 
-![image](https://github.com/IARSystems/project-migration-tools/assets/54443595/5f6c2e02-411b-45d0-ae03-d3607a5c03e1)
+| Required parameters  | Description                                              | Required version | Observation
+| -                    | -                                                        | -                | -
+| `-p`                 | Project Directory ([`$PROJ_DIR$`](Glossary#proj_dir))    | 4.2.0+           | REQUIRED
+| `-n`                 | Project Name ([`$PROJ_FNAME$`](Glossary#proj_fname))     | 4.2.0+           | REQUIRED
+| `-c`                 | Configuration ([`$CONFIG_NAME$`](Glossary#config_name))  | 4.2.0+           | REQUIRED
+
+| Options   | Description                        | Default(`*`)        | Required version      | Observation
+| -         | -                                  | -                   | -                     | -
+| `-f`      | Force folder selection             | `true`/__`false*`__ | 4.2.0+                |
+| `-i`      | Populate with headers              | `true`/__`false*`__ | 4.2.7+                | __(*new)__
+| `-l`      | Enable logging                     | `true`/__`false*`__ | 4.2.0+                |
+
+>[!NOTE] 
+> When executed without the required parameters, the following Information Window will show:
+>
+>![image](https://github.com/IARSystems/ewptool/assets/54443595/313acabb-5287-441c-b1cd-356b52f34695)
+
+> [!TIP]
+> Refer to [Customizing menu entries in the IDE](Customizing-menu-entries-in-the-IDE) changing the default options when operating from the IDE.
