@@ -18,7 +18,7 @@ The required parameters and options are:
 | -         | -                                  | -                   | -                     | -
 | `-f`      | Force folder selection             | `true`/__`false*`__ | 4.2.0+                |
 | `-i`      | Populate with headers              | `true`/__`false*`__ | 4.2.7+                | __(*new)__
-| `-l`      | Enable logging                     | __`true*`__/`false` | 4.2.0+                |
+| `-l`      | Enable logging                     | `true`/__`false*`__ | 4.2.0+                |
 
 >[!NOTE] 
 > When executed without the required parameters, the following Information Window will show:
