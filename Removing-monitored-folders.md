@@ -10,4 +10,5 @@ For example:
 </EWPtool>
 ```
 
-Adding folders to the be monitored by EWPtool is a one-way operation. The configuration file is human-readable and can be manually edited for removal of any `<selectedPath>` entries that later became undesired.
+>[!NOTE]
+>Adding folders to the be monitored by EWPtool is a one-way operation. The configuration file is human-readable and can be manually edited for removal of any `<selectedPath>` entries that later became undesired.
