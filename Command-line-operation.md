@@ -3,7 +3,7 @@ EWPtool can be used directly from the command line (e.g., "Command Prompt" or "P
 ## Usage
 The syntax for using EWPtool from the command line is:
 ```
-EWPtool.exe -p <drive>:\<project-folder> -n <project-name> -c <build-configuration> [OPTIONS]
+EWPtool.exe -p <drive>:\<project-dir> -n <project-name> -c <build-configuration> [OPTIONS]
 ```
 
 The required parameters are:
@@ -16,11 +16,11 @@ The required parameters are:
 
 The options and their defaults (__`*`__) are:
 
-| Options   | Description (/accepted values)               | Required version      | Observation
-| -         | -                                            | -                     | -
-| `-f`      | Force folder selection (`true`/__`false*`__) | 4.2.0+                |
-| `-i`      | Populate with headers (`true`/__`false*`__)  | 4.2.7+                | __(*new)__
-| `-l`      | Enable logging (`true`/__`false*`__)         | 4.2.0+                |
+| Options   | Description                                  | Accepted values          | Required version      | Observation
+| -         | -                                            | -                        | -                     | -
+| `-f`      | Force folder selection                       | `true`/__`false*`__      | 4.2.0+                |
+| `-i`      | Populate with headers                        | `true`/__`false*`__      | 4.2.7+                | __(*new)__
+| `-l`      | Enable logging                               | `true`/__`false*`__      | 4.2.0+                |
 
 >[!NOTE] 
 > When executed without the required parameters, the following Information Window will show:
