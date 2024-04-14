@@ -6,7 +6,7 @@ The syntax for using EWPtool from the command line is:
 EWPtool.exe -p <drive>:\<project-folder> -n <project-name> -c <build-configuration> [OPTIONS]
 ```
 
-The required parameters and options are:
+The required parameters are:
 
 | Required parameters  | Description                                              | Required version | Observation
 | -                    | -                                                        | -                | -
@@ -14,11 +14,13 @@ The required parameters and options are:
 | `-n`                 | Project Name ([`$PROJ_FNAME$`](Glossary#proj_fname))     | 4.2.0+           | REQUIRED
 | `-c`                 | Configuration ([`$CONFIG_NAME$`](Glossary#config_name))  | 4.2.0+           | REQUIRED
 
-| Options   | Description                        | Default(`*`)        | Required version      | Observation
-| -         | -                                  | -                   | -                     | -
-| `-f`      | Force folder selection             | `true`/__`false*`__ | 4.2.0+                |
-| `-i`      | Populate with headers              | `true`/__`false*`__ | 4.2.7+                | __(*new)__
-| `-l`      | Enable logging                     | `true`/__`false*`__ | 4.2.0+                |
+The options and their defaults (__`*`__) are:
+
+| Options   | Description (/accepted values)               | Required version      | Observation
+| -         | -                                            | -                     | -
+| `-f`      | Force folder selection (`true`/__`false*`__) | 4.2.0+                |
+| `-i`      | Populate with headers (`true`/__`false*`__)  | 4.2.7+                | __(*new)__
+| `-l`      | Enable logging (`true`/__`false*`__)         | 4.2.0+                |
 
 >[!NOTE] 
 > When executed without the required parameters, the following Information Window will show:
