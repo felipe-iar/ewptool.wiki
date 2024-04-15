@@ -28,4 +28,4 @@ The options and their defaults (__`*`__) are:
 >![image](https://github.com/IARSystems/ewptool/assets/54443595/313acabb-5287-441c-b1cd-356b52f34695)
 
 > [!TIP]
-> Refer to [Customizing menu entries in the IDE](Customizing-menu-entries-in-the-IDE) changing the default options when operating from the IDE.
+> Refer to [Customizing menu entries in the IDE](Customizing-menu-entries-in-the-IDE) for changing the default options when operating from the IDE.
