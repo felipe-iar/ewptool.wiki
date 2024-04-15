@@ -2,7 +2,7 @@ The menu entries in the IDE for EWPtool come from `common/config/EWPtool.menuite
 
 ## Practical Example
 Starting from EWPtool version 4.2.0, a log file is generated automatically under:
-`$PROJ_DIR$/settings/$PROJ_FNAME$.log` when the tool is invoked from the IDE.
+[`$PROJ_DIR$`](Glossary#proj_dir)/settings/[`$PROJ_FNAME$`](Glossary#proj_fname).cfg when the tool is invoked from the IDE.
 
 While many times this log file is useful for verifying changes performed in the project file, diagnosing eventual problems, or even for providing feedback on the issue tracker, there are some scenarios where the log file preferably should not be automatically generated.
 
