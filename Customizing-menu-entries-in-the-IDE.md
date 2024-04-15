@@ -1,12 +1,12 @@
-The menu entries in the IDE for EWPtool come from [`$EW_DIR$`](Glossary#ew_dir)/common/config/EWPtool.menuitems. This file is written in XML format so that it can be manually edited for changing EWPtool's default behavior.
+The menu entries in the IDE for EWPtool come from [`$EW_DIR$`](Glossary#ew_dir)`/common/config/EWPtool.menuitems`. This file is written in XML format so that it can be manually edited for changing EWPtool's default behavior.
 
 ## Practical Example
 Starting from EWPtool version 4.2.0, a log file is generated automatically under:
-[`$PROJ_DIR$`](Glossary#proj_dir)/settings/[`$PROJ_FNAME$`](Glossary#proj_fname).cfg when the tool is invoked from the IDE.
+[`$PROJ_DIR$`](Glossary#proj_dir)`/settings/`[`$PROJ_FNAME$`](Glossary#proj_fname)`.cfg` when the tool is invoked from the IDE.
 
 While many times this log file is useful for verifying changes performed in the project file, diagnosing eventual problems, or even for providing feedback on the issue tracker, there are some scenarios where the log file preferably should not be automatically generated.
 
-The following configuration can replace the original contents from the [`$EW_DIR$`](Glossary#ew_dir)/common/config/EWPtool.menuitems file and will disable the log file generation with `-l false`:
+The following configuration can replace the original contents from the [`$EW_DIR$`](Glossary#ew_dir)`/common/config/EWPtool.menuitems` file and will disable the log file generation with `-l false`:
 ```xml
 <?xml version="1.0" encoding="iso-8859-1"?>
 
