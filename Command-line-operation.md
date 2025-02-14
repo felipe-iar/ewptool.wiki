@@ -16,11 +16,11 @@ The required parameters are:
 
 The options and their defaults (__`*`__) are:
 
-| Options   | Description                                      | Accepted values          | Required version      | Observation
-| -         | -                                                | -                        | -                     | -
-| `-f`      | Force folder selection                           | `true`/__`false*`__      | 4.2.0+                |
-| `-i`      | Populate the project tree with all headers files | `true`/__`false*`__      | 4.2.7+                | __(*new)__
-| `-l`      | Enable logging                                   | `true`/__`false*`__      | 4.2.0+                |
+| Options   | Description                                            | Accepted values          | Required version      | Observation
+| -         | -                                                      | -                        | -                     | -
+| `-f`      | Force folder selection                                 | `true`/__`false*`__      | 4.2.0+                |
+| `-i`      | Populate the project tree with all found headers files | `true`/__`false*`__      | 4.2.7+                | __(*new)__
+| `-l`      | Enable logging                                         | `true`/__`false*`__      | 4.2.0+                |
 
 >[!NOTE] 
 > When executed without the required parameters, the following Information Window will show:
