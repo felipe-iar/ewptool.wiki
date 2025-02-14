@@ -3,24 +3,24 @@ EWPtool can be used directly from the command line (e.g., "Command Prompt" or "P
 ## Usage
 The syntax for using EWPtool from the command line is:
 ```
-EWPtool.exe -p <drive>:\<project-dir> -n <project-name> -c <build-configuration> [OPTIONS]
+EWPtool.exe -p <\path\to\project-dir> -n <project-name> -c <configuration-name> [OPTIONS]
 ```
 
 The required parameters are:
 
-| Required parameters  | Description                                              | Required version | Observation
-| -                    | -                                                        | -                | -
-| `-p`                 | Project Directory ([`$PROJ_DIR$`](Glossary#proj_dir))    | 4.2.0+           | REQUIRED
-| `-n`                 | Project Name ([`$PROJ_FNAME$`](Glossary#proj_fname))     | 4.2.0+           | REQUIRED
-| `-c`                 | Configuration ([`$CONFIG_NAME$`](Glossary#config_name))  | 4.2.0+           | REQUIRED
+| Required parameters  | Description                                                             | Required version | Observation
+| -                    | -                                                                       | -                | -
+| `-p`                 | Full path to the Project Directory ([`$PROJ_DIR$`](Glossary#proj_dir))  | 4.2.0+           | REQUIRED
+| `-n`                 | Project Name ([`$PROJ_FNAME$`](Glossary#proj_fname))                    | 4.2.0+           | REQUIRED
+| `-c`                 | Configuration name ([`$CONFIG_NAME$`](Glossary#config_name))            | 4.2.0+           | REQUIRED
 
 The options and their defaults (__`*`__) are:
 
-| Options   | Description                                  | Accepted values          | Required version      | Observation
-| -         | -                                            | -                        | -                     | -
-| `-f`      | Force folder selection                       | `true`/__`false*`__      | 4.2.0+                |
-| `-i`      | Populate with headers                        | `true`/__`false*`__      | 4.2.7+                | __(*new)__
-| `-l`      | Enable logging                               | `true`/__`false*`__      | 4.2.0+                |
+| Options   | Description                                      | Accepted values          | Required version      | Observation
+| -         | -                                                | -                        | -                     | -
+| `-f`      | Force folder selection                           | `true`/__`false*`__      | 4.2.0+                |
+| `-i`      | Populate the project tree with all headers files | `true`/__`false*`__      | 4.2.7+                | __(*new)__
+| `-l`      | Enable logging                                   | `true`/__`false*`__      | 4.2.0+                |
 
 >[!NOTE] 
 > When executed without the required parameters, the following Information Window will show:
