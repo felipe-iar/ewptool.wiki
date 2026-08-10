@@ -1,6 +1,6 @@
-When migrating from GNU to IAR you might face a major difference between the way both compilers present you with their diagnostics.
+When migrating from GNU to IAR, you might face a major difference in the way the two compilers present their diagnostics.
 
-Where in GNU you need to enable all the warnings you want to have by compiling with `-W*` flags, IAR features a fully-fledged verbose from the start. The IAR C/C++ Compiler will give you all its compiling diagnostics (warnings -and- errors) regarding the C and/or C++ Language Standards, except for the ones you explicitly choose to suppress.
+Whereas with GNU you need to enable the warnings you want by compiling with -W* flags, IAR is fully verbose from the start. The IAR C/C++ Compiler will give you all of its diagnostics (both warnings and errors) related to the C and/or C++ language standards, except for those you explicitly choose to suppress.
 
 With IAR, diagnostics can be easily suppressed by using [`#pragma diag_suppress`][iccarm-suppress-pragmas] within the code, or else, via the [`--diag_suppress`][iccarm-suppress-opt] compiler option at your discretion.
 
@@ -11,28 +11,28 @@ With IAR, diagnostics can be easily suppressed by using [`#pragma diag_suppress`
 ### Example
 When a source file gives you `Warning[Pe177]: variable "dummy" was declared but never referenced`, you can suppress it using `icc<target> ... --diag_suppress=Pe177` during compilation.
 
-Building a project where the compiler issues no errors nor warnings means that its source code follows the C (and/or C++) Language Specification(s).
+Building a project in which the compiler issues no errors or warnings means that its source code conforms to the C (and/or C++) language specification(s).
 
 ## Static Analysis
-The C and C++ Language Specifications come with undefined behavior (UB). Embedded systems projects under certification burden might require subset of the C and/or C++ Languages which involves the language constructs that are safe to use, treating UB as a violation.
+The C and C++ language specifications include undefined behavior (UB). Embedded systems projects that are under a certification burden may need to use a subset of the C and/or C++ languages that consists only of constructs considered safe to use, treating UB as a violation.
 
-Over the years, the industry defined many coding standards scoped into safety, reliability and portability for the C and C++ languages, where some of the most popular are:
+Over the years, the industry has defined many coding standards focused on safety, reliability, and portability for the C and C++ languages. Some of the most popular are:
 - MISRA (Motor Industry Software Reliability Association)
 - CERT (Computer Emergency Response Team)
 
-These coding standards span to hundreds of rules which would burden a programmer to check all of them manually. For that reason, static code analyzers were developed for automating such a task. IAR offers [C-STAT][web-cstat], which is highly integrated with the IAR Compiler and automates the task of analyzing source code and reporting with regards to coding standards compliance.
+These coding standards contain hundreds of rules, which would be burdensome for a programmer to check manually. IAR offers [C-STAT][web-cstat], which is highly integrated with the IAR Compiler and automates the task of analyzing source code and reporting on compliance with coding standards.
 
 <!-- links -->
 [web-cstat]: https://docs.iar.com/ewarm/10.1x/en/c-stat--static-analysis/c-stat--for-static-analysis.html
 
-It is recommended to always run the C-STAT analysis __after__ a successful compilation, as a 2nd pass, so that *valid* C/C++ source code deviating from the selected coding standard(s) can be revealed. Note however that, sometimes, there might be some overlap in which some rule might trigger a certain warning where the compiler already provided diagnostics.
+It is recommended to always run the C-STAT analysis __after__ a successful compilation, as a 2nd pass, so that *valid* C/C++ source code deviating from the selected coding standard(s) can be revealed. Note, however, that there can sometimes be overlap: a rule may trigger a warning for something the compiler has already diagnosed.
 
-Using a static code analyzer is not only recommended for projects under certification burden but also for any embedded software projects where improved robustness and quality are desired. For that reason, IAR C-STAT brings its standard checks which is a collection of rules of what IAR considers to be the bare minimal for *any* embedded software project.
+Using a static code analyzer is not only for projects under a certification burden but also for any embedded software project in which improved robustness and quality are desired. For that reason, IAR C-STAT includes its standard checks, a collection of rules that IAR considers the bare minimum for **any** embedded software project.
 
 ### Suppressing C-STAT warnings
-A project might be relying on 3rd party libraries which fall outside the analysis' scope.
+A project might rely on third-party libraries that fall outside the scope of the analysis.
 
-In such cases, it is possible to use C-STAT [directives][docs-cstat-directives] to disable specific checks (or group of checks) on the source code of your choosing.
+In such cases, it is possible to use C-STAT [directives][docs-cstat-directives] to disable specific checks (or groups of checks) on the source code of your choosing.
 
 <!-- links -->
 [docs-cstat-directives]: https://docs.iar.com/ewarm/10.1x/en/c-stat--static-analysis/c-stat--for-static-analysis/descriptions-of-compiler-extensions-for-c-stat/c--stat-directives-in-comments.html
@@ -52,7 +52,7 @@ The `//cstat op [+|-]tag` option can be used for leaving library headers outside
 ```
 
 ## Recommended settings
-Now that you have a better understanding on how a compiler's diagnostics differ from the static analysis we can narrow down to an equivalency list between GNU and IAR. The following list represents a general overview, containing a strong but non-exhaustive warning set. 
+Now that you have a better understanding of how a compiler’s diagnostics differ from static analysis, we can look at an equivalence list between GNU and IAR. The following list represents a general overview, containing a strong but non-exhaustive warning set. 
 
 ### `-Wall`
 Turns on many individual warnings (e.g., `-Waddress`, `-Wformat=1`, `-Wunused`, `-Wuninitialized`, `-Wparentheses`, `-Wreturn-type`, etc.). The IAR Compiler will warn you by default:
@@ -189,7 +189,7 @@ int main(void) {
 }
 ```
 
-In summary, the C Language Specification is permissive. After compiling, always consider a static analyzer encompassing the appropriate ruleset for your embedded software project.
+In summary, the C Language Specification is permissive. After compiling, always consider a static analyzer encompassing the appropriate rule set for your embedded software project.
 
 >[!NOTE]
 >The above results were obtained using IAR Embedded Workbench for Arm version 10.10.1.
