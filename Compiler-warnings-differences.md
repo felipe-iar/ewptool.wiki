@@ -55,10 +55,23 @@ The `//cstat op [+|-]tag` option can be used for leaving library headers outside
 Now that you have a better understanding of how a compiler’s diagnostics differ from static analysis, we can look at an equivalence list between GNU and IAR. The following list represents a general overview, containing a strong but non-exhaustive warning set. 
 
 ### `-Wall`
-Turns on many individual warnings (e.g., `-Waddress`, `-Wformat=1`, `-Wunused`, `-Wuninitialized`, `-Wparentheses`, `-Wreturn-type`, etc.). The IAR Compiler will warn you by default:
+Turns on many individual warnings (e.g., `-Waddress`, `-Wformat=1`, `-Wunused`, `-Wuninitialized`, `-Wparentheses`, `-Wreturn-type`, etc.). By default, the IAR Compiler will warn you about unused, initialized variables or missing return types, whereas IAR C-STAT with the MISRA C:2012 rules will suggest parentheses for clarity:
 ```c
+#include <stdio.h>
+
+int foo(int x) {
+  if (x > 0)
+    return 5;
+}
+
 int main(void) {
   int x;  // Warning[Go029]: Variable "x" is used uninitialized at this location in the sourcecode.
+  int a = foo(0), b = 10, c = 20;
+  
+  if (a || b && c) { // Severity-Medium[MISRAC2012-Rule-12.1]:Suggest parentheses around `b && c' for clarity.
+    printf("true\n");
+  }
+
   return x;
 }
 ```
