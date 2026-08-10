@@ -1,6 +1,6 @@
 When migrating from GNU to IAR, you might face a major difference in the way the two compilers present their diagnostics.
 
-Whereas with GNU you need to enable the warnings you want by compiling with -W* flags, IAR is fully verbose from the start. The IAR C/C++ Compiler will give you all of its diagnostics (both warnings and errors) related to the C and/or C++ language standards, except for those you explicitly choose to suppress.
+Whereas with GNU you need to enable the warnings you want by compiling with `-W*` flags, IAR is fully verbose from the start. The IAR C/C++ Compiler will give you all of its diagnostics (both warnings and errors) related to the C and/or C++ language standards, except for those you explicitly choose to suppress.
 
 With IAR, diagnostics can be easily suppressed by using [`#pragma diag_suppress`][iccarm-suppress-pragmas] within the code, or else, via the [`--diag_suppress`][iccarm-suppress-opt] compiler option at your discretion.
 
