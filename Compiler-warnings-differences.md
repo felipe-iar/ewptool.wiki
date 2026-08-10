@@ -62,7 +62,7 @@ Turns on many individual warnings (e.g., `-Waddress`, `-Wformat=1`, `-Wunused`, 
 int foo(int x) {
   if (x > 0)
     return 5;
-}
+}  // Warning[Pe940]: missing return statement at end of non-void function "foo".
 
 int main(void) {
   int x;  // Warning[Go029]: Variable "x" is used uninitialized at this location in the sourcecode.
